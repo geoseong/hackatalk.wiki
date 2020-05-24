@@ -45,3 +45,6 @@ const GET_LAUNCHES = gql`
 
 ## Fetch Policy
 - [Customizing the fetch policy: Apollo client Tutorial](https://www.apollographql.com/docs/tutorial/queries/#customizing-the-fetch-policy)
+> Sometimes, it's useful to tell Apollo Client to bypass the cache altogether if you have some data that constantly needs to be refreshed. We can do this by customizing the useQuery hook's fetchPolicy.
+
+- By default, Apollo Client's fetch policy is `cache-first`, which means it checks the cache to see if the result is there before making a network request
