@@ -1,4 +1,4 @@
-# Hackatalk UML
+# Hackatalk Diagrams
 
 ## client
 
