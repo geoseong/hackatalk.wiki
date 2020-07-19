@@ -2,7 +2,7 @@
 
 ## client
 
-- [Init: index.js](./diagram-client-index.md)
-- [Root: src/App.tsx](./diagram-client-app_src.md)
+- [Init: index.js](./diagram-client-index)
+- [Root: src/App.tsx](./diagram-client-app_src)
 
 ## server
