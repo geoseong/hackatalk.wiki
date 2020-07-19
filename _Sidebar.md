@@ -1,8 +1,8 @@
-# Hackatalk Diagrams
+### Hackatalk Diagrams
 
-## client
+**client**
 
 - [Init: index.js](./diagram-client-index)
 - [Root: src/App.tsx](./diagram-client-app_src)
 
-## server
+**server**
