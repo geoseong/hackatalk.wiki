@@ -2,10 +2,7 @@
 
 ## client
 
-### index.js
+- [Init: index.js](./diagram-client-index.md)
+- [Root: src/App.tsx](./diagram-client-app_src.md)
 
-![hackatalk flow](./client_index.drawio.svg)
-
-### src/App.tsx
-
-![hackatalk flow](./client_src_app.drawio.svg)
+## server
