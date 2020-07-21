@@ -9,6 +9,8 @@
 
 ### server
 
-## Relay Hooks
+- [Overview](./diagram-server-overview)
 
-- [Relay Hooks Documentation](https://relay.dev/docs/en/api-reference#relay-hooks)
+## References
+
+- [References](./references)

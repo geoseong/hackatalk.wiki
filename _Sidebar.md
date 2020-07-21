@@ -1,3 +1,7 @@
+### Main
+
+- [Go to Home](./Home)
+
 ### Hackatalk Diagrams
 
 **client**
@@ -8,3 +12,7 @@
 **server**
 
 - [Overview](./diagram-server-overview)
+
+### References
+
+- [References](./references)
