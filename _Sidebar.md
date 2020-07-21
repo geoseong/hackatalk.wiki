@@ -15,4 +15,4 @@
 
 ### References
 
-- [References](./references)
+- [References](./References)
