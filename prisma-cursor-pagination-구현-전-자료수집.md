@@ -9,4 +9,9 @@
     - [devoxa / prisma-relay-cursor-connection](https://github.com/devoxa/prisma-relay-cursor-connection)
 
 ## 교육자료
-- [GraphQL Nexus Tutorial[1/5]: GraphQL Nexus Overview](https://www.youtube.com/watch?v=ReVzCfpvmsI)
+- [GraphQL Nexus Tutorial: 5 list](https://www.youtube.com/watch?v=ReVzCfpvmsI&list=PLucG_ap4Oxzi3EWR9HVuuOP2wQQAflzhl)
+  - GraphQL Nexus Tutorial[1/5]: GraphQL Nexus Overview
+  - GraphQL Nexus Tutorial[2/5]: Creating our Prisma data model
+  - GraphQL Nexus Tutorial[3/5]: Creating Nexus Resolvers
+  - GraphQL Nexus Tutorial[4/5]: Using auto-generated GraphQL CRUD
+  - GraphQL Nexus Tutorial[5/5]: Nexus Computed field
